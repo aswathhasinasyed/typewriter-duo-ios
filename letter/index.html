@@ -122,7 +122,9 @@
         bell: ['The Bell', 5, '#6E2824', '#F2D9A6'], machine: ['The Machine', 10, '#A7B6AF', '#1C2823'],
         ribbonRed: ['Ribbon Red', 15, '#EFE3C8', '#A8322A'], nightMail: ['Night Mail', 20, '#1D2A4A', '#E6C88E'],
         carriageReturn: ['Carriage Return', 25, '#ADDDC7', '#1C3A30'], inkwell: ['Inkwell', 30, '#161514', '#E6DCC8'],
-        fold: ['The Fold', 40, '#24418E', '#F6F2E6'], airMail: ['Air Mail', 50, '#FBF7EC', '#2C4E8A'] };
+        fold: ['The Fold', 40, '#24418E', '#F6F2E6'], airMail: ['Air Mail', 50, '#FBF7EC', '#2C4E8A'],
+        deskLamp: ['Desk Lamp', 35, '#E8B23A', '#3A2410'], ribbonSpool: ['Ribbon Spool', 45, '#2A2826', '#C8473B'],
+        quill: ['The Quill', 60, '#EDE3F2', '#4B2E66'], seaMail: ['Sea Mail', 70, '#1E5A6B', '#EAF4F1'] };
       var st = stamps[stamp];
       if (from || to) {
         document.getElementById('fromName').textContent = from;
@@ -144,7 +146,8 @@
       }
       if (initial) document.getElementById('initial').textContent = initial;
       var wax = { oxblood: ['#A8443C', '#7A1717', '#3E0E0C'], forest: ['#4E7A5E', '#2E4A38', '#18281E'],
-                  navy: ['#4A5E8E', '#2A3A62', '#161F38'], gold: ['#F0D9A6', '#C9A46A', '#7A5C30'] }[seal];
+                  navy: ['#4A5E8E', '#2A3A62', '#161F38'], gold: ['#F0D9A6', '#C9A46A', '#7A5C30'],
+                  jet: ['#5A5856', '#262423', '#0E0D0C'], plum: ['#8E5A8E', '#5B2E5E', '#2E1530'] }[seal];
       if (wax) {
         var peekEl = document.getElementById('peek');
         peekEl.style.background = 'radial-gradient(circle at 38% 32%, ' + wax[0] + ' 0%, ' + wax[1] + ' 60%, ' + wax[2] + ' 100%)';
